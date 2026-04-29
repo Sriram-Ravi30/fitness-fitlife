@@ -1,0 +1,75 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    @apply scroll-smooth;
+  }
+
+  body {
+    @apply bg-light-50 dark:bg-dark-950 text-gray-900 dark:text-gray-100 transition-colors duration-200 font-poppins;
+  }
+
+  h1 {
+    @apply text-4xl font-bold font-poppins;
+  }
+
+  h2 {
+    @apply text-3xl font-bold font-poppins;
+  }
+
+  h3 {
+    @apply text-2xl font-bold font-poppins;
+  }
+
+  h4 {
+    @apply text-xl font-semibold font-poppins;
+  }
+
+  p {
+    @apply text-base leading-relaxed;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply px-4 py-2 bg-primary text-white font-semibold rounded-lg hover:bg-green-600 active:scale-95 transition-all duration-200;
+  }
+
+  .btn-secondary {
+    @apply px-4 py-2 bg-gray-200 dark:bg-dark-800 text-gray-900 dark:text-gray-100 font-semibold rounded-lg hover:bg-gray-300 dark:hover:bg-dark-700 active:scale-95 transition-all duration-200;
+  }
+
+  .btn-icon {
+    @apply p-2 rounded-lg hover:bg-gray-200 dark:hover:bg-dark-800 transition-colors duration-200;
+  }
+
+  .card {
+    @apply bg-white dark:bg-dark-800 rounded-xl p-6 shadow-card dark:shadow-none dark:border dark:border-dark-700 transition-all duration-200;
+  }
+
+  .card-hover {
+    @apply hover:shadow-card-hover dark:hover:shadow-none hover:-translate-y-1 transition-all duration-200;
+  }
+
+  .input-field {
+    @apply w-full px-4 py-2 rounded-lg border border-gray-300 dark:border-dark-700 bg-white dark:bg-dark-800 text-gray-900 dark:text-gray-100 placeholder-gray-400 dark:placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition-all duration-200;
+  }
+
+  .badge {
+    @apply inline-block px-3 py-1 rounded-full text-sm font-semibold;
+  }
+
+  .badge-success {
+    @apply bg-green-100 dark:bg-green-900 text-green-800 dark:text-green-100;
+  }
+
+  .badge-warning {
+    @apply bg-yellow-100 dark:bg-yellow-900 text-yellow-800 dark:text-yellow-100;
+  }
+
+  .badge-error {
+    @apply bg-red-100 dark:bg-red-900 text-red-800 dark:text-red-100;
+  }
+}
